@@ -1,0 +1,5 @@
+# Dependências do projeto
+
+tensorflow>=2.16,<2.23
+opencv-python>=4.10,<5
+numpy>=1.26,<2.2
