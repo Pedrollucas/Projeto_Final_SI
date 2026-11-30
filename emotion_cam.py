@@ -22,7 +22,7 @@ face_detector = cv2.CascadeClassifier(
 )
 
 # Iniciar a câmera
-camera = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+camera = cv2.VideoCapture(0)
 if not camera.isOpened():
     print("Erro: não foi possível abrir a câmera.")
     exit()
